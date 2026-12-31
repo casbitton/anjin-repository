@@ -1,9 +1,174 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Anjin repository</title>
-<body style="font:1.1rem/1.6 system-ui;max-width:40rem;margin:3rem auto;padding:0 1rem">
-<h1>Anjin repository</h1>
-<p>In Kodi, install <a href="repository.anjin-1.0.0.zip">repository.anjin-1.0.0.zip</a> with <b>Add-ons › Install from zip file</b>. Then choose <b>Install from repository › Anjin repository › Web interface › Anjin</b>. Kodi keeps it up to date from then on.</p>
-<!-- Kodi remembers a folder it has browsed as holding only what the page links to, and then will not fetch
-     anything else from it: without these, installing from here ends in "Could not connect to repository". -->
-<p hidden><a href="addons.xml">addons.xml</a> <a href="addons.xml.sha256">addons.xml.sha256</a></p>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anjin: a web interface for Kodi</title>
+<meta name="description" content="Anjin puts your whole Kodi in any browser: your library, what is playing, the queue and the settings. One add-on, nothing else to run.">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Anjin: your whole Kodi, in your hand">
+<meta property="og:description" content="A web interface for Kodi. One add-on, nothing else to run.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://casbitton.github.io/anjin-repository/">
+<meta property="og:image" content="https://casbitton.github.io/anjin-repository/site/img/home-desk.webp">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site/site.css">
+<script src="site/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="./"><img src="site/icon.svg" alt="" width="34" height="34">Anjin</a>
+  <nav aria-label="Page">
+    <a href="#remote">Remote</a>
+    <a href="#library">Library</a>
+    <a href="#live">Live TV</a>
+    <a href="#more">Features</a>
+    <a class="pill" href="#install">Install</a>
+  </nav>
+</header>
+
+<main id="main">
+<div class="hero wrap">
+  <h1>Your whole Kodi.<br>In your hand.</h1>
+  <p class="lead">A web interface that feels like a great app, on your phone, tablet or computer. One Kodi add-on, and nothing else to run.</p>
+  <p class="cta"><a class="btn" href="#install">Install Anjin</a><a class="btn ghost" href="#remote">Take a look</a></p>
+  <p class="fine">Free, under the MIT licence. Tested on Kodi 22 and 21.3.</p>
+  <div class="stage">
+    <div class="screen"><img src="site/img/home-desk.webp" width="1920" height="1200" alt="The Home screen on a computer, offering to resume a half-watched film"></div>
+    <div class="phone"><img src="site/img/playing-phone.webp" width="780" height="1688" alt="A film playing, controlled from a phone"></div>
+  </div>
+</div>
+
+<section id="remote" class="wrap center">
+  <h2>The remote you never lose.</h2>
+  <p>Pause, skip, change subtitles or type into a search box on the TV. Video always plays on Kodi, never in the browser.</p>
+  <div class="phones">
+    <figure class="rise"><div class="phone"><img src="site/img/remote-phone.webp" width="780" height="1688" loading="lazy" alt="The remote, with a large ring for moving around the TV"></div><figcaption><b>Move around the TV</b>It tells you what is highlighted</figcaption></figure>
+    <figure class="rise"><div class="phone"><img src="site/img/film-phone.webp" width="780" height="1688" loading="lazy" alt="A film's page with its artwork, picture and sound formats and a Resume button"></div><figcaption><b>Pick up where you stopped</b>One tap from the film's page</figcaption></figure>
+    <figure class="rise"><div class="phone"><img src="site/img/movies-phone.webp" width="780" height="1688" loading="lazy" alt="The film library as a grid of posters"></div><figcaption><b>Find tonight's film</b>Filter, sort, or be surprised</figcaption></figure>
+  </div>
+</section>
+
+<section id="tv" class="wrap split">
+  <div>
+    <h2>When the TV asks, answer from the sofa.</h2>
+    <p>A question, list or menu that Kodi puts on the TV appears on your phone too. For everything else, See the TV shows Kodi's screen beside the remote keys.</p>
+    <ul class="ticks">
+      <li>Kodi's own bookmarks, the same ones you see on the TV</li>
+      <li>Kodi's menu for a title, a recording or an add-on item</li>
+      <li>Restart Kodi (on Linux and Windows) or reload the skin</li>
+    </ul>
+  </div>
+  <div class="duo">
+    <div class="phone rise"><img src="site/img/box-phone.webp" width="780" height="1688" loading="lazy" alt="A question from Kodi, Keep this resolution?, with Yes and No buttons on a phone"></div>
+    <div class="phone rise"><img src="site/img/bookmarks-phone.webp" width="780" height="1688" loading="lazy" alt="Three bookmarks in the film that is playing, on a phone"></div>
+  </div>
+</section>
+
+<section id="queue" class="wrap center">
+  <h2>See what's on. Choose what's next.</h2>
+  <p>A live timeline with the finish time, chapter marks on Kodi 22, and a queue you can drag into order. Save it as a playlist when it's a keeper.</p>
+  <div class="screen big rise"><img src="site/img/queue-desk.webp" width="1920" height="1200" loading="lazy" alt="Now playing on a computer, with the queue open beside the poster"></div>
+</section>
+
+<section id="library" class="center">
+  <div class="wrap">
+    <h2>Your library, looking its best.</h2>
+    <p>Your own artwork, large. Films, sets, shows, music, music videos and files, with filters that combine.</p>
+  </div>
+  <div class="posters" aria-hidden="true">
+    <img src="site/img/p1.webp" alt="" loading="lazy"><img src="site/img/p7.webp" alt="" loading="lazy"><img src="site/img/p4.webp" alt="" loading="lazy"><img src="site/img/p12.webp" alt="" loading="lazy"><img src="site/img/p6.webp" alt="" loading="lazy"><img src="site/img/p2.webp" alt="" loading="lazy"><img src="site/img/p10.webp" alt="" loading="lazy"><img src="site/img/p41.webp" alt="" loading="lazy">
+  </div>
+  <div class="wrap">
+    <div class="screen big rise"><img src="site/img/show-desk.webp" width="1920" height="1200" loading="lazy" alt="A TV show's page, with its episodes and the next one to watch"></div>
+    <div class="pair">
+      <article class="rise"><h3>Every episode in its place</h3><p>Seasons, what you have watched and what comes next, on one page. Unwatched plots stay hidden if Kodi is set to hide them.</p></article>
+      <article class="rise"><h3>Fix things as you find them</h3><p>Edit details and artwork, pick the right match, rate and mark watched, one title or many at once. Manage a film's versions and extras, too.</p></article>
+    </div>
+    <div class="screen big rise"><img src="site/img/albums-desk.webp" width="1920" height="1200" loading="lazy" alt="The album library"></div>
+  </div>
+</section>
+
+<section id="live" class="wrap center">
+  <h2>What's on, at a glance.</h2>
+  <p>With a TV add-on in Kodi: channels, a guide you can search, timers, series rules and recordings.</p>
+  <div class="screen big rise"><img src="site/img/guide-desk.webp" width="1920" height="1200" loading="lazy" alt="A TV guide on a computer, with six channels and what is on now highlighted"></div>
+</section>
+
+<section id="find" class="wrap center">
+  <h2>Type a few letters. There it is.</h2>
+  <p>Search titles, people, channels, add-ons and settings. On a keyboard, press Ctrl K or Cmd K from anywhere.</p>
+  <div class="screen big rise"><img src="site/img/commands-desk.webp" width="1920" height="1200" loading="lazy" alt="A command box over the Home screen, listing matching titles and actions"></div>
+</section>
+
+<section id="yours" class="wrap split">
+  <div>
+    <h2>Make it yours.</h2>
+    <p>Dark, light or automatic, and eight accent colours. Try one.</p>
+    <div class="swatches" role="group" aria-label="Show the picture in another accent colour" hidden>
+      <button type="button" data-accent="amber" aria-pressed="false" aria-label="Gold"></button><button type="button" data-accent="blue" aria-pressed="false" aria-label="Blue"></button><button type="button" data-accent="violet" aria-pressed="true" aria-label="Violet"></button><button type="button" data-accent="pink" aria-pressed="false" aria-label="Pink"></button><button type="button" data-accent="orange" aria-pressed="false" aria-label="Orange"></button><button type="button" data-accent="teal" aria-pressed="false" aria-label="Teal"></button><button type="button" data-accent="green" aria-pressed="false" aria-label="Green"></button><button type="button" data-accent="silver" aria-pressed="false" aria-label="Silver"></button>
+    </div>
+  </div>
+  <div class="duo">
+    <div class="phone"><img id="accent" src="site/img/accent-violet.webp" width="585" height="1266" loading="lazy" alt="A film's page in the dark theme, with a violet Play button"></div>
+    <div class="phone"><img src="site/img/light-phone.webp" width="780" height="1688" loading="lazy" alt="A film's page in the light theme"></div>
+  </div>
+</section>
+
+<section id="more" class="wrap">
+  <h2 class="center">And the rest of Kodi, too.</h2>
+  <ul class="grid">
+    <li><h3>Music</h3><p>Albums and artists, lyrics while a song plays, and Kodi's party mode.</p></li>
+    <li><h3>Playlists</h3><p>Save the queue, and make smart playlists that the TV can use too.</p></li>
+    <li><h3>Subtitles</h3><p>Search for them, pick one, and nudge the timing while you watch.</p></li>
+    <li><h3>Pictures</h3><p>Run a slideshow: zoom, turn and move around from your phone.</p></li>
+    <li><h3>Settings</h3><p>Kodi and skin settings, with help text. See what you have changed, and save a copy to restore.</p></li>
+    <li><h3>Add-ons</h3><p>Browse video and music add-ons, change their settings, and install or remove them with an install PIN.</p></li>
+    <li><h3>Sources</h3><p>Add, change and remove folders and network shares from your computer.</p></li>
+    <li><h3>Profiles</h3><p>Switch Kodi profile from the top bar.</p></li>
+    <li><h3>Health</h3><p>Find missing artwork, check the device and read Kodi's log.</p></li>
+    <li><h3>Kodi's rules</h3><p>Follows your Kodi settings for hiding unwatched plots, movie sets, empty shows and more.</p></li>
+    <li><h3>Keyboard</h3><p>Shortcuts for playback and navigation, which you can change or turn off.</p></li>
+    <li><h3>Private</h3><p>Served by your own Kodi. No account, and the page loads nothing from anywhere else.</p></li>
+  </ul>
+</section>
+
+<section id="install" class="wrap">
+  <h2 class="center">Set it up once.</h2>
+  <p class="intro">Six steps on the TV, then open it on your phone. Your phone or computer needs to be on the same network as Kodi.</p>
+  <ol class="steps">
+    <li><p><b>Turn on web control.</b> In <b>Settings › Services › Control</b>, set a <b>Password</b> first (the username is already <code>kodi</code>). Then turn on <b>Allow remote control via HTTP</b> and <b>Allow remote control from applications on other systems</b>, and answer <b>Yes</b> to each of Kodi’s warnings.</p></li>
+    <li><p><b>Allow add-ons from a zip file.</b> Turn on <b>Settings › System › Add-ons › Unknown sources</b> and choose <b>Yes</b> at the warning. Kodi warns you because any zip you install this way gets access to the device. You can turn it off again after step 4.</p></li>
+    <li><p><b>Add the address.</b> In <b>Settings › File manager › Add source</b>, select <b>[Enter path…]</b>, type <code>https://casbitton.github.io/anjin-repository</code> and choose <b>OK</b>. Then type <code>Anjin</code> in the name box and choose <b>OK</b>.</p></li>
+    <li><p><b>Install the repository.</b> Open <b>Add-ons</b>, then the open box icon at the top left, <b>Install from zip file</b>, <b>Anjin</b> and <code>repository.anjin-1.0.0.zip</code>.</p></li>
+    <li><p><b>Install Anjin.</b> On the same screen choose <b>Install from repository › Anjin repository › Web interface › Anjin › Install</b>.</p></li>
+    <li><p><b>Choose it.</b> In <b>Settings › Services › Control › Web interface</b>, pick <b>Anjin</b>. Kodi carries on with its old web interface until you do.</p></li>
+  </ol>
+  <p class="note">Now open <code>http://</code>, your Kodi's address and <code>:8080</code> in a browser, for example <code>http://192.168.1.20:8080</code>. Kodi shows the address under <b>Settings › System information</b>. On a phone, add it to your Home Screen to keep it like an app. Kodi then keeps Anjin up to date.</p>
+  <p class="note">Set a password: without one, anyone on your network can control Kodi, and a website you visit might be able to send it commands. Keep Kodi off the public internet, and use a VPN from outside your home.</p>
+</section>
+
+<section id="questions" class="wrap">
+  <h2 class="center">Questions.</h2>
+  <details><summary>Does video play in the browser?</summary><p>No. Anjin controls Kodi, and everything plays on the TV.</p></details>
+  <details><summary>Do I need another server or app?</summary><p>No. It is a single add-on that Kodi serves itself.</p></details>
+  <details><summary>Which Kodi does it work with?</summary><p>It is tested on Kodi 22 and 21.3. Chapter marks, setting what a source contains and looking music up again need Kodi 22.</p></details>
+  <details><summary>Why does my browser ask for a password?</summary><p>That plain box comes from Kodi, so Anjin cannot restyle it. Enter the username and password you set in step 1. Your browser can usually save them.</p></details>
+  <details><summary>Can I add it to my Home Screen?</summary><p>Yes, on phones and computers. Opening offline and keeping the screen awake also need https.</p></details>
+  <details><summary>Can I go back to an earlier version?</summary><p>Yes. Open <b>Add-ons › My add-ons › Web interface › Anjin › Versions</b> and pick an earlier number marked <b>Anjin repository</b>. Then close Anjin in your browser and open it again. Kodi stays there until you turn <b>Auto-update</b> back on from the same page. It then updates at its next check, or press <b>Update</b> to do it now.</p><p>While <b>Auto-update</b> is on and a newer version is waiting, Kodi shows <b>Update</b> in place of <b>Versions</b>. Turn <b>Auto-update</b> off to see it.</p></details>
+  <details><summary>Something is not working. Where do I say?</summary><p><a href="https://github.com/casbitton/anjin-repository/issues/new/choose">Report a problem on GitHub</a>. You need a free account and everyone can read what you write, so leave out passwords, network addresses and personal details.</p></details>
+  <details><summary>Is anything left that needs the TV?</summary><p>A few jobs that Kodi only offers on its own screens, such as importing a library, setting a lock code, creating profiles and arranging channels. See the TV shows you those screens beside the remote keys.</p></details>
+</section>
+</main>
+
+<footer class="wrap">
+  <!-- Kodi fetches nothing from a folder it has browsed unless the page links to it. Without these, installing fails. -->
+  <p hidden><a href="addons.xml">addons.xml</a> <a href="addons.xml.sha256">addons.xml.sha256</a></p>
+  <p><a href="repository.anjin-1.0.0.zip">repository.anjin-1.0.0.zip</a></p>
+  <p>Anjin is independent. It is not affiliated with or endorsed by Team Kodi or the XBMC Foundation. Kodi is a trademark of the XBMC Foundation.</p>
+  <p>The films, shows, albums and people in these pictures are made up.</p>
+</footer>
+</body>
 </html>
