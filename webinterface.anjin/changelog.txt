@@ -1,3 +1,7 @@
+v0.17.1
+- A PIN for installing add-ons, chosen before the rename to Anjin, works again
+- Restarting Kodi now says it is restarting, not that Kodi was closed
+
 v0.17.0
 - Strophe is now called Anjin, with a new icon
 - Bookmarks are Kodi's own, the same ones you see on the TV. They replace Moments, and ones you saved can be moved across
