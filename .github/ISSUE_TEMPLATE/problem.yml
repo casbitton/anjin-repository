@@ -1,0 +1,38 @@
+name: Report a problem
+description: Something in Anjin does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Reports are public.** Leave out passwords, API keys, network addresses and anything that names you or where you live. Check screenshots and logs before you attach them.
+  - type: textarea
+    id: what
+    attributes: { label: "What happened?", description: "What you saw, and what you expected instead." }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: "How can we make it happen?", description: "The steps, starting from opening Anjin." }
+    validations: { required: true }
+  - type: input
+    id: anjin
+    attributes: { label: Anjin version, description: "Shown under System › Anjin." }
+    validations: { required: true }
+  - type: input
+    id: kodi
+    attributes: { label: Kodi version and device, placeholder: "Kodi 22 on a Raspberry Pi 5" }
+    validations: { required: true }
+  - type: input
+    id: browser
+    attributes: { label: Phone or computer, and browser, placeholder: "iPhone, Safari" }
+    validations: { required: true }
+  - type: textarea
+    id: files
+    attributes: { label: Screenshot or log, description: "Optional. System › Log can download Kodi's log. Read it first and remove anything private." }
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed passwords, network addresses and other private details.
+          required: true
