@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="webinterface.anjin" version="0.17.0" name="Anjin" provider-name="casbitton">
+  <requires>
+    <import addon="xbmc.json" version="12.0.0"/>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <!-- No "entry" attribute: Kodi would serve dist/index.html at "/", where its relative asset URLs break. The root index.html forwards to dist/ instead. -->
+  <extension point="xbmc.webinterface"/>
+  <!-- Runs on the Kodi device, for what Kodi gives a web page no command for. helper.py takes the page's requests. -->
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.python.script" library="helper.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Control Kodi from a browser on your phone or laptop</summary>
+    <description lang="en_GB">Anjin is a fast web remote for Kodi. Navigate the TV, see and control what is playing, reorder the queue, and browse movies, TV shows, music, favourites and files. Everything runs from this add-on: there is no companion server, and video always plays on Kodi, never in the browser.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/casbitton/Anjin</source>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="repository.anjin" version="1.0.0" name="Anjin repository" provider-name="casbitton">
+  <extension point="xbmc.addon.repository" name="Anjin repository">
+    <dir>
+      <info compressed="false">https://casbitton.github.io/anjin-repository/addons.xml</info>
+      <checksum verify="sha256">https://casbitton.github.io/anjin-repository/addons.xml.sha256</checksum>
+      <datadir zip="true">https://casbitton.github.io/anjin-repository/</datadir>
+      <hashes>sha256</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Keeps the Anjin web interface up to date</summary>
+    <description lang="en_GB">Install Anjin from here and Kodi updates it by itself.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets><icon>icon.png</icon></assets>
+  </extension>
+</addon>
+</addons>

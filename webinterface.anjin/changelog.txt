@@ -1,0 +1,160 @@
+v0.17.0
+- Strophe is now called Anjin, with a new icon
+- Bookmarks are Kodi's own, the same ones you see on the TV. They replace Moments, and ones you saved can be moved across
+- When two people answer the same box on the TV, or remove a bookmark, at the same moment, only one press goes through
+
+v0.16.0
+- Answer the questions, lists and menus Kodi puts on the TV, from Anjin
+- See the TV beside the Remote
+- Manage a film's versions and extras, and open Kodi's own menu for a title, recording or add-on item
+- Manage sources and what they contain as Kodi does
+- Restart Kodi or reload the skin, and with HDMI control turn the TV on or off
+- Choose folder settings by browsing instead of typing
+- Follows Kodi's settings for hiding unwatched plots and pictures, running seasons together, movie sets, empty shows and artists
+- The sleep timer is gone. Up Next and Backup are suggested add-ons
+- Security: passwords and the install PIN stay out of Kodi's log and the browser's history
+- Fixed: the More keys box was jumbled on a computer when nothing was playing
+
+v0.15.0
+- Anjin now opens dark. If you were on Automatic, pick it once more under System. Light stays if you chose it
+- Four more accent colours: orange, teal, green and silver. Colour now points to Play and progress, so your artwork stands out
+- Change Kodi profile from the top bar, and get help making a new one. Changing profile no longer deletes saved queues and marked moments
+- Now playing on a computer has a larger picture, and opens the queue, cast, lyrics or details beside it
+- The playing bar on a computer has every play button, a time bar and the volume
+- A page's title and Play stay in reach as you scroll, and episodes show a proper poster while playing
+- After an episode, Anjin simply follows what Kodi is set to do
+- Tidier System, Device health, Remote, Library and Home screens, and solid bars on phones
+
+v0.14.0
+- On a phone the Remote is now the one playing screen: it fits without scrolling, with a bigger ring and fewer keys. The Now playing tab is gone
+- The Remote says what the TV has highlighted, and when Kodi is waiting for an answer
+- Chapter marks and the finish time on the timeline, Skip intro where the file marks one, and Stop in the playback row
+- While watching, boost quiet sound and move the subtitles
+- With passthrough, the volume slider is off and marked Receiver. Anjin says what was stopped when you play something else
+- After an episode, Anjin does what Kodi is set to do, and each device can choose otherwise
+- Filter films and episodes by the time you have, and choose which version of a film to play
+- Home, Library, film pages and System are tidier on every screen size, and wide windows are used better. The menu closes to icons
+- The list beside an open film or show is gone, and the connection button shows only when something is wrong
+- Save playlists and smart playlists into Kodi, reorder favourites, and read Kodi's log
+- Live TV can open Kodi's screens on the TV for recordings, timers by time and arranging channels
+- Installing add-ons can be allowed without a web password, using a code shown on the TV
+- The weather panel on System has been removed
+- Fixed: pages sometimes stalling when two asked Kodi for something at once, and the System page on wide screens
+
+v0.13.0
+- Browse video and music add-ons in Anjin, and play from them
+- Change add-on settings and logins, and install, update and remove add-ons with an install PIN
+- TV shows have season tabs on one page, with pictures and descriptions
+- Home is shorter and shows what is playing first, film pages have fewer buttons, and System separates Kodi's settings from Anjin's
+- Choose the right match for a film or show, and search for subtitles, without the TV
+- Open Kodi's calibration and controller screens from Settings, link a film to a TV show, and see the weather
+- Choose a source's folder from a list, and edit sources
+- See which Kodi settings you have changed, and save a copy of your settings to restore later
+- Fixed: network (SMB) sources with a password did not open
+- A new Anjin icon
+
+v0.12.0
+- Add and remove Kodi sources from Library, Files. A change shows after Kodi restarts
+- Playing an episode carries on through its season, and a show can be shuffled
+- A Want to watch list that every device shares, and a row of your Kodi favourites, both on Home
+- Library health lists films and shows without a logo, and can use a logo file that lies beside the video
+- Choose to open on Now playing or the Remote when something is playing
+- After an update, Anjin says what changed
+- The party screen shows a QR code for guests, Search offers genres and new additions before you type, and the full window shows lyrics
+- On Android and desktop, hold the app icon for Remote and Search (needs https)
+- Words over very light or dark artwork are readable, and large text no longer splits words on buttons, library tiles or the TV guide
+
+v0.11.0
+- Music, Live TV and the Remote have the new look
+- Albums take their colour from their cover, with a Shuffle button, and artists with a wide picture get a full-height page
+- Live TV channels are cards showing what is on now and next
+- The Remote shows the artwork of what is playing
+- Fixed: "Play all" on an artist's page was hard to see on phones
+- Fixed: on an iPhone Home Screen app the bottom bar floated above the bottom of the screen
+
+v0.10.0
+- A new look: artwork fills the top of Home and of film and show pages, and the bars float over it like glass
+- Home opens with up to five picks you can swipe or tap between
+- Films and shows are titled with their own logos where your library has them
+- Continue watching and Next up show wide scenes
+- Polished light and dark themes, with brighter buttons in light mode and a deeper dark mode
+- Pictures fade in, people without photos get initials, and System and Health use wide screens better
+
+v0.9.0
+- Music: lists of every song and episode, artist biographies and discographies, lyrics that follow the song, classical works, box sets and editions, and every credited name as a link
+- A party screen for a spare tablet, a guest mode where friends can add songs, and Keep playing, which adds similar music when the queue runs out
+- Music videos have their own section, pages, filters and Home row, and can be edited
+- Library health lists what needs attention, each with its fix. Scan one folder, clean one kind of title, export a library, and manage stored pictures
+- Choose and order the rows on Home, with new rows such as unfinished series
+- Queue: undo, saved queues in this browser, playlist files, and a sleep timer
+- Audio and subtitle offset, playback speed, view and zoom modes, subtitle search, stream details and bookmarks in a title
+- Play or queue a web address, pasted or shared from another app
+- Remote: swipe pad, larger buttons, left or right placement, more keys and slideshow controls
+- Wide screens: browse, open and queue side by side, drag titles into the queue, choose list columns, and press Ctrl K (Cmd K on a Mac) to do anything by name
+- Choose an accent colour. Tablets and sideways phones fit better, and pictures fade at the sides on wide screens
+- Live TV: a guide grid, guide search, reminders, series recording where the TV backend supports it, clash warnings and grouped recordings
+- System: profiles, a health page, add-on details, skin settings, and sending a message to the TV
+- Files: sort, breadcrumbs, search in a folder, download or copy an address
+- With Kodi 22: look an artist or album up again, see what the TV shows, choose what a video source contains, and more on show pages
+- Ready for translation: follows Kodi's language and date format, and works right to left
+- Follows the browser's text size and works in high contrast. Very long queues open at once
+- Security: passwords in network paths are hidden outside the Inspector, and Anjin no longer runs inside other websites
+- Search says when it has more results than it shows
+- Fixed: Files failing with "Invalid params" on film folders, and a rating lost when a title was looked up again
+
+v0.6.0
+- Select many films, shows, artists or albums, then act on all of them: mark watched, rate, add to the queue, edit or remove
+- Start with the Select button, or hold a title or right-click it. Shift-click picks everything in between, and Escape leaves
+- The selection stays while you search and filter
+- Add or remove a genre or tag on every title while each keeps its others. Set a movie set or certificate for all
+- Shows how far it is on every screen, and can be stopped
+- Says which titles did not go through and why, and selects them again
+- Undo puts back exactly what each title had. Removing cannot be undone, so it asks first
+
+v0.5.0
+- Edit the details of films, sets, shows, seasons, episodes, artists, albums and songs. Only what you changed is sent, and it can be undone
+- Unsaved changes are kept if you leave the page by accident
+- Says so when Kodi accepts a change but does not keep it
+- Give your own rating, 1 to 10
+- Choose artwork from what Kodi can find or by address, with a preview first
+- Look a title up again, under another name if needed. Your rating is kept and the page follows the title
+- Remove a title from the library. The files stay on disk
+- Forget where you stopped, with undo
+- Favourites are now a heart, and ratings a star
+- Fixed: pages with a background picture could slide sideways on wide screens
+
+v0.4.0
+- Library front page shows what each section holds, with genres to start from
+- Filter by watched state, genre, decade, certificate, resolution, HDR, tag, director and studio, in any combination
+- Sort by title, date added, year, rating, length, last played or at random, in either direction
+- Posters, small posters or a list, remembered for each section
+- Jump by letter in long lists, and "Surprise me" for a random pick
+- Filters are part of the address, so Back and bookmarks return to them
+- Cast, directors, genres and studios are links, and each person has a page
+- "More like this" on film and show pages
+- Search finds people, and remembers recent searches
+- Add and remove favourites, with undo, and open favourite shows and albums in Anjin
+- Mark a whole show or season as watched, with undo
+- Choose light, dark or automatic
+
+v0.3.0
+- Home: pick up where you left off in one tap, next episodes, recently added, recently played and on now
+- New navigation: Home, Library, Now playing, Remote, System, with search on every screen
+- Pages take their colour from the artwork, and artwork moves between pages (off when reduced motion is on)
+- Controls respond at once, then follow Kodi's answer
+- Right-click, or touch and hold, any title for play next, add to queue, mark as watched and more
+- Mark films and episodes as watched, with undo
+- Film pages show the cast and trailer; show pages play the next unwatched episode
+- The side pane on wide windows appears only when something plays, and can be hidden
+- Back returns to the page you came from
+
+v0.2.0
+- Phase 2: System (Kodi settings, add-ons, library scan and clean, keep the screen on, Inspector), Live TV with the programme guide, timers and recordings
+- Keyboard shortcuts list, and every separate key press is sent in order
+- Built-in add-ons that Kodi will not disable show a plain message
+- Channels without a logo no longer request one
+- Scan and Clean stay on one line on narrow screens
+
+v0.1.0
+- First release: Remote, Now playing, Queue and Library
+- Live updates over WebSocket, with automatic polling when port 9090 is blocked
