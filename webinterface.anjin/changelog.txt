@@ -1,3 +1,8 @@
+v0.19.0
+- Library health finds logo files waiting beside your videos and sets them all with one button, with Undo
+- A warning before moving a source or removing its titles that watched marks, ratings and chosen artwork will be lost
+- Fixed on phones and narrow screens: cut-off Library pictures, search hint and picture dates, and a header that shifted while connecting
+
 v0.18.0
 - Tidier headings, spacing and layouts on phones and computers
 - Screens show the shape of what is coming while they load
