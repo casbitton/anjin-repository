@@ -1,3 +1,8 @@
+v0.18.0
+- Tidier headings, spacing and layouts on phones and computers
+- Screens show the shape of what is coming while they load
+- Restarting Kodi goes straight to the restarting message
+
 v0.17.1
 - A PIN for installing add-ons, chosen before the rename to Anjin, works again
 - Restarting Kodi now says it is restarting, not that Kodi was closed
